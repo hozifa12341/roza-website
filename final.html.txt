@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>صفحتك الشخصية</title>
+<style>
+body {
+  background: #ffb6c1;
+  font-family: Arial;
+  text-align: center;
+  color: white;
+}
+h1 { font-size: 50px; }
+</style>
+</head>
+<body>
+<h1>صفحتك هنا ❤️</h1>
+<p>ضع صورك وأغنيتك المفضلة هنا</p>
+</body>
+</html>

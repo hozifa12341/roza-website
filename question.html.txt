@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>سؤال</title>
+<style>
+  body { background: #ffb6c1; text-align:center; font-family: Arial; color:white; }
+  input { padding: 10px; font-size: 18px; }
+</style>
+</head>
+<body>
+<h2>ايه اكتر حاجه انا بحبها؟</h2>
+<input type="text" id="answer" placeholder="اكتب الاجابة">
+<button onclick="checkAnswer()">دخول</button>
+
+<script>
+function checkAnswer() {
+  const ans = document.getElementById('answer').value.trim();
+  if(ans === "انتي"){
+    window.location.href = "love.html";
+  } else {
+    alert("حاول تاني 😢");
+  }
+}
+</script>
+</body>
+</html>
